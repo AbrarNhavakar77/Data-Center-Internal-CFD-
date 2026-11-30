@@ -1,0 +1,30 @@
+Metric,Value,Unit,Note
+Case,Internal_Model_Icepak_Run_Sample_Internal,-,Run_Sample_Internal.cfd.dat
+RCI_Hi,100.00,%,Herrlin (n = all 348 rack intakes)
+RCI_Lo,100.00,%,Herrlin (n = all 348 rack intakes)
+RCI_Hi_doc_variant,100.00,%,Word-file definition (n = 0 over-temp points)
+RCI_Lo_doc_variant,100.00,%,Word-file definition (n = 0 under-temp points)
+Rack_intakes_used,348,-,per-face statistic = areaAve
+Above_T_Rec_Hi,0,-,T_Rec_Hi = 27 C
+Above_T_All_Hi,0,-,T_All_Hi = 32 C
+Below_T_Rec_Lo,0,-,T_Rec_Lo = 18 C
+Below_T_All_Lo,0,-,T_All_Lo = 15 C
+Intake_T_min,18.45,C,
+Intake_T_mean,20.03,C,
+Intake_T_max,23.36,C,
+RTI,105.06,%,above 100 %: recirculation
+T_supply,18.34,C,mass-weighted over 16 faces
+T_return,31.99,C,mass-weighted over 16 faces
+dT_room,13.65,C,T_return - T_supply
+T_rack_intake,19.98,C,mass-weighted over 348 faces
+T_rack_exhaust,32.97,C,mass-weighted over 348 faces
+dT_equip,12.99,C,T_exhaust - T_intake
+Volume_flow_supply,617.11,m^3 s^-1,
+Volume_flow_return,617.16,m^3 s^-1,
+Volume_flow_rack_intake,604.13,m^3 s^-1,
+Volume_flow_rack_exhaust,604.03,m^3 s^-1,
+Rack_to_supply_airflow,97.90,%,above 100 % = recirculation / below = bypass
+Racks_with_intake_and_exhaust,348,-,racks missing one side: 0
+Zones_not_found,0 rack / 4 cooling,-,see the RCI_RTI_zones CSV
+Sign_convention,-,-,sign convention FLIPPED automatically (intake was hotter than exhaust)
+Flow_method,volume,-,massFlow = CFX variable / density = areaInt of rho*V / volume = no density in file
